@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="76" height="92" viewBox="0 -16 76 92">
+  <rect x="4" y="32" width="16" height="26" rx="6" fill="#6a7180" stroke="#2c303a" stroke-width="2.5"/>
+  <rect x="56" y="32" width="16" height="26" rx="6" fill="#6a7180" stroke="#2c303a" stroke-width="2.5"/>
+  <rect x="15" y="10" width="46" height="57" rx="12" fill="#8a91a1" stroke="#2c303a" stroke-width="2.5"/>
+  <rect x="17" y="50" width="42" height="15" rx="7" fill="#727a8a"/>
+  <ellipse cx="27" cy="16" rx="7" ry="2.6" fill="#b0b6c3"/>
+  <path d="M23 19 L29 26 L26 34" stroke="#4a505c" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M53 41 L48 47 L51 55" stroke="#4a505c" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <rect x="21" y="25" width="34" height="13" rx="4" fill="#2b2f38"/>
+  <rect x="25" y="28" width="9" height="6" rx="2" fill="#ffd166"/>
+  <rect x="42" y="28" width="9" height="6" rx="2" fill="#ffd166"/>
+  <path d="M31 53 L38 48 L45 53" stroke="#ffd166" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M22 4 L28 -10 L33 0 L38 -13 L43 0 L48 -10 L54 4 Z" fill="#ffd34d" stroke="#5a3a06" stroke-width="2.4" stroke-linejoin="round"/><circle cx="38" cy="-2" r="2.8" fill="#e2484a"/></svg>
